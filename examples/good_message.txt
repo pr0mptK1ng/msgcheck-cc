@@ -1,0 +1,3 @@
+fix(parser): handle empty input
+
+The parser crashed when the input was an empty string. It now returns an empty result.
